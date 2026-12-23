@@ -1,4 +1,4 @@
-FROM node:26.13.1-trixie-slim AS builder
+FROM node:26.15.1-trixie-slim AS builder
 
 WORKDIR /rerum-imperium
 
